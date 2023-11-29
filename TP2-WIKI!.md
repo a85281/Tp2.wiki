@@ -6,7 +6,7 @@ Ao longo do trabalho foram feitos varios commits pelos os alunos adicionando fic
 ![image](https://github.com/a85281/Tp2/assets/148544649/294d358d-3318-40cc-a4cd-2b89e0ced7bf)
 
 
-##├── src
+## ├── src
 
     ├── clientes.py
 
