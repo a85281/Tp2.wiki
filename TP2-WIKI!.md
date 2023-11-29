@@ -6,11 +6,17 @@ Ao longo do trabalho foram feitos varios commits pelos os alunos adicionando fic
 ![image](https://github.com/a85281/Tp2/assets/148544649/294d358d-3318-40cc-a4cd-2b89e0ced7bf)
 
 Seguimos o modo do Git Flow para fazer este trabalho usando:
+
 Main Branch (main): Reflete a produção.
+
 Develop Branch (develop): Reflete a próxima versão planejada para produção.
+
 Feature Branches (feature): Criados para desenvolver novos recursos.
+
 Release Branches (release): Preparação para uma nova versão de produção.
+
 Hotfix Branches (hotfix): Correção rápida de problemas na produção.
+
   
 
 ## ─Pasta do trabalho - src
