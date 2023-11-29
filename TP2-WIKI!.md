@@ -1,4 +1,4 @@
-### WIKI
+# WIKI
 O trabalho os alunos consiste em implementar uma aplicação utilizando a linguagem de programação Python, e fazer a documentação do código fonte da mesma. Nesta foram implementadas as user stories definidas na primeira parte do trabalho, fazendo depois o controlo de versões através do Git. 
 Ao longo do trabalho foram feitos varios commits pelos os alunos adicionando ficheiros novos ao original junto com o código para adicionar nas diversas branchs que foram sendo criadas como a branch release, develop e main, sendo depois feito o merge, e git pull das mesmas até chegar a branch main, apartir da branch develop, release e por final main.
 ## A base de dados deste aparece toda na pasta src onde contém o trabalho todo utilizando tudo dito antes.
