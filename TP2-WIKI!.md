@@ -23,23 +23,24 @@ Ao longo do trabalho foram feitos varios commits pelos os alunos adicionando fic
 ## Alguns comandos utilizados ao longo do trabalho:
 -git add .
 
--git commit -m "Adicionando clientes
+-git commit -m "..."
 
--git switch -c a85281/novo-cliente
+-git switch -c a85281/nao-sei
 
--git commit -a -m "Adicionado funcionalidade novo cliente"
+-git commit -a -m "..."
 
 -git switch develop
 
--git merge a85281/nova-fatura
+-git merge a85281/nao-sei
 
 -git branch
 
--git branch -d a85
+-git branch -d a85../nao-sei
 
 -git push
 
 -git switch release
 
 -git switch main
+
 
