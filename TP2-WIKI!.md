@@ -8,10 +8,15 @@ Ao longo do trabalho foram feitos varios commits pelos os alunos adicionando fic
 
 ##├── src
     ├── clientes.py
+
     ├── faturas.py
+
     ├── io_ficheiros.py
+
     ├── io_terminal.py
+
     ├── main.py
+
     ├── veiculos.py
   
 ## Alguns comandos utilizados ao longo do trabalho:
